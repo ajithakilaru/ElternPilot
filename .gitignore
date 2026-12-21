@@ -1,0 +1,23 @@
+# dependencies
+node_modules
+
+# secrets
+.env*
+!.env.example
+
+# local user data written by the app (answers, uploads, memory, traces)
+.data/
+
+# Next.js build output and generated files
+.next/
+next-env.d.ts
+*.tsbuildinfo
+
+# DeepEval evaluation (evals/README.md): Python env, generated exports and results
+evals/.venv/
+evals/exports*/
+.deepeval/
+__pycache__/
+.pytest_cache/
+evals/results/
+.DS_Store
