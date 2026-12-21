@@ -2,7 +2,7 @@
 
 An AI assistant that guides parents through the **Hessen Elterngeld application** (births from 01.04.2025), and a hands-on demo of AI agents, tools, RAG, LangChain, structured output and human-in-the-loop design.
 
-> Learning project. It gives information, not legal advice.
+> Learning project, built as a team project. It gives information, not legal advice.
 
 ## Quick start
 
